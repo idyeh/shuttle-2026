@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>课前环境配置 · Set up your programming environment</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, "Microsoft YaHei", sans-serif; line-height: 1.6; color: #172a31; }
+    body { max-width: 54rem; margin: auto; padding: 2rem clamp(1rem, 5vw, 3rem) 4rem; }
+    h1, h2, h3 { line-height: 1.25; }
+    h2 { border-top: 1px solid #b4c6c8; margin-top: 2rem; padding-top: 1.25rem; }
+    h3 { margin-bottom: .4rem; }
+    p { margin: .45rem 0 .8rem; }
+    a { color: #005d70; text-underline-offset: .15em; }
+    pre { padding: .85rem 1rem; overflow: auto; background: #edf4f4; border-left: 3px solid #41818e; }
+    code { font-family: ui-monospace, Consolas, monospace; font-size: .94em; }
+    nav li { margin: .35rem 0; }
+    @media print { body { max-width: none; padding: 0; } h2, h3 { break-after: avoid; } pre { white-space: pre-wrap; break-inside: avoid; } }
+  </style>
+<link rel="icon" href="../../brand/logos/icon-light.png"></head>
+<body>
+<main>
+  <h1>课前环境配置<br><span lang="en">Set up your programming environment</span></h1>
+  <p>课前请用 W00 资料包完成一次模拟配送。你会用 C 编译器和 GNU make 编译控制程序，用 Python 3.10 或更高版本运行模拟，再用浏览器查看回放。课程脚本只使用 Python 标准库。</p>
+  <p lang="en">Use the W00 preparation pack to run one delivery before class. A C compiler and GNU make build the controller. Python 3.10 or later runs the simulation using its standard library. A browser displays the replay.</p>
+  <nav aria-label="选择环境 · Choose your environment">
+    <ul>
+      <li><a href="#linux">在 Windows 中使用 Linux（WSL 或课程虚拟机） · Linux in WSL or the course VM</a></li>
+      <li><a href="#windows">直接在 Windows 中使用 PowerShell · Native Windows with PowerShell</a></li>
+      <li><a href="#macos">使用 Apple 芯片的 Mac · Mac with Apple silicon</a></li>
+      <li><a href="#editor">用文本编辑器或 VS Code 做第一课练习 · Edit your first C file</a></li>
+      <li><a href="#help">检查常见问题 · Troubleshooting</a></li>
+    </ul>
+  </nav>
+
+  <section id="linux">
+    <h2>Linux 课堂环境 · Linux in WSL or a virtual machine</h2>
+    <p>如果老师已经提供 Ubuntu 虚拟机，启动它并打开终端，直接从第 2 步开始。已经装好 WSL 的同学也可以直接打开 Ubuntu。</p>
+    <p lang="en">If your instructor provides an Ubuntu VM, start it, open its terminal and go to step 2. If you already have Ubuntu in WSL, open it from the Start menu.</p>
+    <h3>1. 安装 WSL（自用电脑） · Install WSL on your own Windows PC</h3>
+    <p>在支持 WSL 2 的 Windows 10 或 11 上，以管理员身份打开 PowerShell，运行下面的命令。按提示重启，然后打开 Ubuntu，创建 Linux 用户名和密码。在学校机房使用老师提供的环境。</p>
+    <p lang="en">On a Windows 10 or 11 PC that supports WSL 2, open PowerShell as administrator and run the command below. Restart when prompted. Launch Ubuntu and create your Linux username and password. On a managed lab PC, use the environment supplied by your instructor. <a href="https://learn.microsoft.com/en-us/windows/wsl/install">Microsoft WSL installation guide</a></p>
+    <pre><code>wsl --install -d Ubuntu</code></pre>
+    <h3>2. 在 Ubuntu 终端准备工具 · Prepare the tools in the Ubuntu terminal</h3>
+    <p>如果机房已装好工具，只需运行下面的版本检查。自行配置 Ubuntu 时，运行前两行安装软件。</p>
+    <p lang="en">On a preconfigured lab machine, start with the version checks. On your own Ubuntu installation, run the first two commands to install the tools.</p>
+    <pre><code>sudo apt update
+sudo apt install build-essential python3 unzip nano
+gcc -dumpmachine
+make --version
+python3 --version
+uname -m</code></pre>
+    <p><code>uname -m</code> 显示 <code>x86_64</code> 时，从 <code>linux/</code> 下载带 <code>linux-x86_64</code> 的 W00 压缩包；显示 <code>aarch64</code> 或 <code>arm64</code> 时，选 <code>linux-arm64</code>。这一步按虚拟机或 WSL 中的输出选择。</p>
+    <p lang="en">Use the output from inside Linux to pick the W00 ZIP in <code>linux/</code>. Choose <code>linux-x86_64</code> for <code>x86_64</code> or <code>linux-arm64</code> for <code>aarch64</code> or <code>arm64</code>.</p>
+    <h3>3. 解压并运行 · Extract the pack and run a delivery</h3>
+    <pre><code>mkdir -p ~/shuttle-course
+cd ~/shuttle-course</code></pre>
+    <p>在 WSL 中输入 <code>explorer.exe .</code> 打开当前文件夹。把下载的压缩包复制到这里，重命名为 <code>W00.zip</code>。在其他虚拟机中，可用虚拟机的浏览器或共享文件夹，把压缩包存到同一位置。</p>
+    <p lang="en">In WSL, type <code>explorer.exe .</code> to open the current folder in File Explorer. Copy the downloaded archive here and name it <code>W00.zip</code>. In a separate VM, use its browser or shared folder to put the ZIP in the same location. <a href="https://learn.microsoft.com/en-us/windows/wsl/filesystems">Microsoft guide to WSL files</a></p>
+    <pre><code>unzip W00.zip -d W00
+cd W00/shuttle
+make
+python3 glue/run.py --scenario baseline
+python3 glue/viz.py logs/run.csv --output logs/replay.html</code></pre>
+    <p>看到 <code>DELIVERED</code> 后，在 WSL 中输入 <code>explorer.exe logs</code>（也可以输入 <code>explorer.exe .</code> 再打开 <code>logs</code>）。双击 <code>replay.html</code> 查看配送过程。虚拟机用户直接在文件管理器中打开该文件。</p>
+    <p lang="en">Look for <code>DELIVERED</code>. In WSL, use <code>explorer.exe .</code>, open <code>logs</code>, and double-click <code>replay.html</code>. In a VM, open the same file from its file manager.</p>
+  </section>
+
+  <section id="windows">
+    <h2>Windows 原生环境 · Native Windows on Intel or AMD PCs</h2>
+    <h3>1. 安装工具 · Install the toolchain</h3>
+    <p>下载并安装 x86_64 版 MSYS2。以下示例使用默认安装目录 <code>C:\msys64</code>。打开开始菜单里的 <strong>MSYS2 UCRT64</strong>，在这个终端中更新软件。如果更新过程关闭了窗口，重新打开 UCRT64，再运行一次更新命令。</p>
+    <p lang="en">Install the x86_64 edition of MSYS2. These examples use its default location, <code>C:\msys64</code>. Open <strong>MSYS2 UCRT64</strong> from Start and update it. If the update closes the terminal, reopen UCRT64 and repeat the update. <a href="https://www.msys2.org/">MSYS2 installer</a> · <a href="https://www.msys2.org/docs/updating/">Update instructions</a></p>
+    <pre><code>pacman -Syu</code></pre>
+    <p>更新完成后，在同一 UCRT64 终端安装 GCC、GNU make 和 Python。<span lang="en">After the update finishes, install GCC, GNU make and Python in the UCRT64 terminal.</span></p>
+    <pre><code>pacman -S --needed mingw-w64-ucrt-x86_64-gcc mingw-w64-ucrt-x86_64-make mingw-w64-ucrt-x86_64-python</code></pre>
+    <h3>2. 打开普通 PowerShell · Open a regular PowerShell window</h3>
+    <p>第一行让当前 PowerShell 找到刚安装的工具。更换了 MSYS2 安装目录的同学，请相应修改路径。下次打开 PowerShell 时可再执行第一行，也可把该目录加入账户的用户 Path。</p>
+    <p lang="en">The first line makes the tools available in this PowerShell session. Adjust the path if you installed MSYS2 elsewhere. Repeat it in each new PowerShell window, or add the directory to your user Path once.</p>
+    <pre><code>$env:Path = "C:\msys64\ucrt64\bin;$env:Path"
+gcc -dumpmachine
+mingw32-make --version
+python --version</code></pre>
+    <p>确认 GCC 输出 <code>x86_64-w64-mingw32</code>，Python 版本至少为 3.10。<span lang="en">Check for <code>x86_64-w64-mingw32</code> and Python 3.10 or later.</span></p>
+    <h3>3. 解压并运行 · Extract the pack and run a delivery</h3>
+    <p>从 <code>windows/</code> 下载带 <code>windows-x86_64</code> 的 W00 压缩包。在资源管理器中选“全部提取”，解压到用户文件夹下的 <code>shuttle-course\W00</code>。打开该文件夹应能看到 <code>START_HERE.md</code> 和 <code>shuttle</code>。</p>
+    <p lang="en">Download the <code>windows-x86_64</code> W00 ZIP from <code>windows/</code>. In File Explorer choose <strong>Extract All</strong> and use <code>shuttle-course\W00</code> under your user folder. Check that it contains <code>START_HERE.md</code> and the <code>shuttle</code> folder. In the same PowerShell session, run these commands.</p>
+    <pre><code>Set-Location "$HOME\shuttle-course\W00\shuttle"
+mingw32-make
+python glue/run.py --scenario baseline
+python glue/viz.py logs/run.csv --output logs/replay.html
+Start-Process .\logs\replay.html</code></pre>
+    <p>模拟器输出 <code>DELIVERED</code>，浏览器中会显示这次配送的回放。<span lang="en">The simulator should report <code>DELIVERED</code>, and your browser should open the replay.</span></p>
+  </section>
+
+  <section id="macos">
+    <h2>Apple 芯片的 Mac · Mac with Apple silicon</h2>
+    <p>在终端运行 <code>uname -m</code>，显示 <code>arm64</code> 时选择 <code>macos/</code> 中的 W00 资料包。用 <code>cc --version</code> 和 <code>make --version</code> 检查工具。如果缺少编译工具，运行 <code>xcode-select --install</code>。确认 <code>python3 --version</code> 为 3.10 或更高。</p>
+    <p lang="en">If Terminal reports <code>arm64</code> for <code>uname -m</code>, choose W00 from <code>macos/</code>. Check <code>cc --version</code> and <code>make --version</code>. Use <code>xcode-select --install</code> if the command-line tools are missing. Check for Python 3.10 or later with <code>python3 --version</code>. <a href="https://www.python.org/downloads/macos/">Python for macOS</a></p>
+    <p>解压后，在 <code>shuttle</code> 文件夹中打开终端，运行以下命令。<span lang="en">Extract the ZIP, open Terminal in its <code>shuttle</code> folder and run the commands below.</span></p>
+    <pre><code>make
+python3 glue/run.py --scenario baseline
+python3 glue/viz.py logs/run.csv --output logs/replay.html
+open logs/replay.html</code></pre>
+  </section>
+
+  <section id="editor">
+    <h2>第一课用什么编辑器？ · Choose an editor for lesson 1</h2>
+    <p>把 S01 单独解压。第一课修改的是 <code>S01/shuttle/exercises/boot.c</code>。用已有的文本编辑器打开这个文件，保存后回到刚才的终端，按任务单重新编译。在 Windows 中可用记事本打开原文件；在 Linux 中，从 <code>S01/shuttle</code> 运行 <code>nano exercises/boot.c</code>，按 Ctrl+O、Enter 保存，Ctrl+X 退出。</p>
+    <p lang="en">Extract S01 into a new folder. Open the existing <code>S01/shuttle/exercises/boot.c</code> in any plain-text editor. Windows Notepad works. In Linux, run <code>nano exercises/boot.c</code> from <code>S01/shuttle</code>. Press Ctrl+O, Enter to save, then Ctrl+X to exit. Keep the <code>.c</code> extension and rebuild in the same terminal using the task sheet.</p>
+    <p>已安装 VS Code 的同学可用“文件 → 打开文件夹”打开 S01。用 WSL 时，可在 Windows 的 VS Code 中安装 WSL 扩展，然后在 Ubuntu 的 S01 文件夹中运行 <code>code .</code>。集成终端应显示所选环境。以上练习也可以全部在独立终端中完成。</p>
+    <p lang="en">If you use VS Code, open the extracted S01 folder with <strong>File → Open Folder</strong>. For WSL, install the WSL extension in Windows VS Code and run <code>code .</code> from S01 inside Ubuntu. Use the terminal for the environment you selected. All exercises also work in a separate terminal. <a href="https://code.visualstudio.com/docs/remote/wsl">VS Code in WSL</a></p>
+  </section>
+  <section id="help">
+    <h2>遇到问题时 · Troubleshooting</h2>
+    <ul>
+      <li><strong>找不到命令 · Command not found.</strong> Windows 用户重新执行 PowerShell 的 Path 设置，然后运行 <code>Get-Command gcc, mingw32-make, python</code>。Linux 用户在 Ubuntu 终端重新检查安装。 <span lang="en">In PowerShell, repeat the Path step and check the three commands. In Ubuntu, check the Linux packages.</span></li>
+      <li><strong>找不到 Makefile · Missing Makefile.</strong> 进入解压后的 <code>shuttle</code>，确认能看到 <code>Makefile</code>。 <span lang="en">Enter the extracted <code>shuttle</code> folder and check that it contains <code>Makefile</code>.</span></li>
+      <li><strong>目标文件不匹配 · Wrong object format.</strong> 检查 <code>gcc -dumpmachine</code> 和压缩包文件名。要切换环境，请另行解压对应包，只迁移自己写的源文件和日志。 <span lang="en">Compare the compiler target with the ZIP name. When switching environments, extract a matching pack in a fresh folder and carry over your own source files and notes.</span></li>
+    </ul>
+    <p>课前请保留终端中的 <code>DELIVERED</code> 结果和 <code>logs/replay.html</code>。需要帮助时，把压缩包文件名、终端类型、<code>gcc -dumpmachine</code> 的输出及第一条报错发给老师。</p>
+    <p lang="en">Keep the <code>DELIVERED</code> result and <code>logs/replay.html</code> for class. If you need help, send your instructor the ZIP filename, terminal used, compiler target and first error message.</p>
+  </section>
+</main>
+</body>
+</html>

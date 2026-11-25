@@ -1,0 +1,4 @@
+(() => {const data=window.COURSE_COMPARISON,body=document.getElementById('comparison-results');if(!data||!body)return;
+for(const item of data.comparison){const row=document.createElement('tr');for(const value of [`${item.low} / ${item.high} / ${item.reserve}`,item.result.delivered+'/'+item.result.task_count,item.result.ticks,item.result.charge_actions,item.result.hits+' / '+item.result.blocked]){const td=document.createElement('td');td.textContent=value;row.append(td);}const td=document.createElement('td'),link=document.createElement('a');link.href='../../site/'+item.recording;link.textContent='Inspect recording';td.append(link);row.append(td);body.append(row);}
+document.getElementById('comparison-source').textContent='Workload: '+data.scenario+' · Same map, orders, starting states and scenario seed. Controller and workload hashes are retained with the recording data.';
+})();

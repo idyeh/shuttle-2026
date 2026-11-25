@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.7.33">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Welcome to Programming – Programming · Closed Loop</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<link href="../../brand/logos/icon-light.png" rel="icon" type="image/png">
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-47637fa5df3b4fbd14cef77d5e711b3a.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-2ce136c38f9932e1321b2ef721ba69ba.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="../../brand/course.css">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="../../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../../brand/logos/icon-light.svg" alt="" class="navbar-logo">
+    </a>
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title">Programming · Closed Loop</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../index.html"> 
+<span class="menu-text">Course</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="../../course/guides/course-guide.html" aria-current="page"> 
+<span class="menu-text">Start here</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../course/week-00/start.html"> 
+<span class="menu-text">Set up</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-learning-units" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Learning units</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-learning-units">    
+        <li>
+    <a class="dropdown-item" href="../../course/loops/L01/mission.html">
+ <span class="dropdown-text">Loop 1 · Boot</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../course/loops/L02/mission.html">
+ <span class="dropdown-text">Loop 2 · Reflex</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../course/loops/L03/mission.html">
+ <span class="dropdown-text">Loop 3 · Mode</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../course/loops/L04/mission.html">
+ <span class="dropdown-text">Loop 4 · Filter</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../course/loops/L05/mission.html">
+ <span class="dropdown-text">Loop 5 · Map</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../course/loops/L06/mission.html">
+ <span class="dropdown-text">Loop 6 · Close the Loop</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../course/loops/L07/mission.html">
+ <span class="dropdown-text">Loop 7 · Route</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../course/loops/L08/mission.html">
+ <span class="dropdown-text">Loop 8 · Telemetry</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../course/loops/L09/mission.html">
+ <span class="dropdown-text">Loop 9 · Orders</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../course/loops/L10/mission.html">
+ <span class="dropdown-text">Loop 10 · Energy</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../course/loops/L11/mission.html">
+ <span class="dropdown-text">Loop 11 · Fleet</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../course/loops/L12/mission.html">
+ <span class="dropdown-text">Loop 12 · Loop Day</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-course-tools" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Course tools</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-course-tools">    
+        <li>
+    <a class="dropdown-item" href="../../course/guides/calendar.html">
+ <span class="dropdown-text">Dates and deadlines</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../course/guides/live-lab.html">
+ <span class="dropdown-text">Local C demonstration</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../course/guides/comparison.html">
+ <span class="dropdown-text">Compare charging policies</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../course/guides/progress.html">
+ <span class="dropdown-text">Your code and evidence</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../course/bug-museum/index.html">
+ <span class="dropdown-text">Bug Museum</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../course/guides/offline.html">
+ <span class="dropdown-text">Print and video backups</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../course/guides/downloads.html">
+ <span class="dropdown-text">Packages</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../../course/guides/readings.html"> 
+<span class="menu-text">Reading</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#a-working-robot-one-decision-at-a-time" id="toc-a-working-robot-one-decision-at-a-time" class="nav-link active" data-scroll-target="#a-working-robot-one-decision-at-a-time">A working robot, one decision at a time</a></li>
+  <li><a href="#four-names-four-jobs" id="toc-four-names-four-jobs" class="nav-link" data-scroll-target="#four-names-four-jobs">Four names, four jobs</a></li>
+  <li><a href="#why-closed-loop" id="toc-why-closed-loop" class="nav-link" data-scroll-target="#why-closed-loop">Why “Closed Loop”?</a></li>
+  <li><a href="#read-the-codes-once-then-use-the-names" id="toc-read-the-codes-once-then-use-the-names" class="nav-link" data-scroll-target="#read-the-codes-once-then-use-the-names">Read the codes once, then use the names</a></li>
+  <li><a href="#the-route-through-six-weeks" id="toc-the-route-through-six-weeks" class="nav-link" data-scroll-target="#the-route-through-six-weeks">The route through six weeks</a></li>
+  <li><a href="#a-typical-meeting" id="toc-a-typical-meeting" class="nav-link" data-scroll-target="#a-typical-meeting">A typical meeting</a></li>
+  <li><a href="#choose-a-task-and-keep-evidence" id="toc-choose-a-task-and-keep-evidence" class="nav-link" data-scroll-target="#choose-a-task-and-keep-evidence">Choose a task and keep evidence</a></li>
+  <li><a href="#how-your-work-is-assessed" id="toc-how-your-work-is-assessed" class="nav-link" data-scroll-target="#how-your-work-is-assessed">How your work is assessed</a></li>
+  <li><a href="#from-one-robot-to-a-team-system" id="toc-from-one-robot-to-a-team-system" class="nav-link" data-scroll-target="#from-one-robot-to-a-team-system">From one robot to a team system</a></li>
+  <li><a href="#begin-here" id="toc-begin-here" class="nav-link" data-scroll-target="#begin-here">Begin here</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Welcome to Programming</h1>
+<p class="subtitle lead">What we will build, how we will learn, and how to find your way</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="a-working-robot-one-decision-at-a-time" class="level2">
+<h2 class="anchored" data-anchor-id="a-working-robot-one-decision-at-a-time">A working robot, one decision at a time</h2>
+<p>Imagine a small warehouse. A robot carries an order from a pickup point to a delivery point. A person crosses its route. Should the robot move, wait, or stop? How will we know that its decision worked?</p>
+<p>In <strong>Programming</strong>, you will answer questions like these with C programs. You begin with a working simulation and gradually take responsibility for its parts. You will also use supplied Python tools to run experiments and inspect results. In the final part of the course, your team will build one small Python tool of its own.</p>
+<p>By the end, you should be able to read and write a small C program, divide a problem into functions and modules, test a boundary case, and explain how evidence changed your code. The robot gives these skills a shared purpose.</p>
+<div class="mission">
+<p><strong>Your first success:</strong> explain three numbers from a sensor record and print them with useful labels. You can begin this task before you understand the whole controller.</p>
+</div>
+</section>
+<section id="four-names-four-jobs" class="level2">
+<h2 class="anchored" data-anchor-id="four-names-four-jobs">Four names, four jobs</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>What it means here</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Programming</strong></td>
+<td>The course name on your timetable.</td>
+</tr>
+<tr class="even">
+<td><strong><ruby class="bilingual-term" lang="en">Closed Loop<rp>(</rp><rt lang="zh-CN">闭环</rt><rp>)</rp></ruby></strong></td>
+<td>The course identity: use feedback to improve a decision.</td>
+</tr>
+<tr class="odd">
+<td><strong>SHUTTLE</strong></td>
+<td>Our software project: a simulated warehouse transport robot and its controller. The name suggests carrying things back and forth; it is not an acronym to expand.</td>
+</tr>
+<tr class="even">
+<td><strong><ruby class="bilingual-term" lang="en">Depot 0<rp>(</rp><rt lang="zh-CN">零号仓</rt><rp>)</rp></ruby></strong></td>
+<td>The fictional warehouse in which the tasks take place. The zero hints at C array positions, which begin at index 0.</td>
+</tr>
+</tbody>
+</table>
+<p>We work with a grid simulation on a computer. A <strong><ruby class="bilingual-term" lang="en">controller<rp>(</rp><rt lang="zh-CN">控制器</rt><rp>)</rp></ruby></strong> is the C program that chooses actions. The <strong><ruby class="bilingual-term" lang="en">World<rp>(</rp><rt lang="zh-CN">仿真世界</rt><rp>)</rp></ruby></strong> is the supplied Python simulation that applies an action and reports the result. A <strong><ruby class="bilingual-term" lang="en">runner<rp>(</rp><rt lang="zh-CN">运行工具</rt><rp>)</rp></ruby></strong> passes messages between them. You will meet their internals gradually.</p>
+</section>
+<section id="why-closed-loop" class="level2">
+<h2 class="anchored" data-anchor-id="why-closed-loop">Why “Closed Loop”?</h2>
+<p>An <strong><ruby class="bilingual-term" lang="en">open-loop<rp>(</rp><rt lang="zh-CN">开环</rt><rp>)</rp></ruby></strong> instruction might say: “Move forward three times.” It follows a plan without checking whether each move happened. A <strong><ruby class="bilingual-term" lang="en">closed-loop<rp>(</rp><rt lang="zh-CN">闭环</rt><rp>)</rp></ruby></strong> controller checks the result before deciding what to do next. When a person blocks the next cell, our robot waits and tries again after the path clears.</p>
+<p>The same idea guides our learning:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Step</th>
+<th>In the robot</th>
+<th>In your work</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong><ruby class="bilingual-term" lang="en">Sense<rp>(</rp><rt lang="zh-CN">感知</rt><rp>)</rp></ruby></strong></td>
+<td>Read the latest position and distance.</td>
+<td>Read the task and observe an input or a failure.</td>
+</tr>
+<tr class="even">
+<td><strong><ruby class="bilingual-term" lang="en">Decide<rp>(</rp><rt lang="zh-CN">决策</rt><rp>)</rp></ruby></strong></td>
+<td>Choose a suitable action.</td>
+<td>Predict a result and choose one change.</td>
+</tr>
+<tr class="odd">
+<td><strong><ruby class="bilingual-term" lang="en">Act<rp>(</rp><rt lang="zh-CN">执行</rt><rp>)</rp></ruby></strong></td>
+<td>Send the action to the World.</td>
+<td>Write, compile, and run the code.</td>
+</tr>
+<tr class="even">
+<td><strong><ruby class="bilingual-term" lang="en">Reflect<rp>(</rp><rt lang="zh-CN">复盘</rt><rp>)</rp></ruby></strong></td>
+<td>Use the returned result in the next decision.</td>
+<td>Compare prediction with output, explain the difference, and try again.</td>
+</tr>
+</tbody>
+</table>
+<p>We call each teaching unit a <strong><ruby class="bilingual-term" lang="en">Loop<rp>(</rp><rt lang="zh-CN">学习单元</rt><rp>)</rp></ruby></strong> because you complete this cycle around one manageable problem. <em>Loop</em> is an ordinary English word, not a letter-by-letter acronym. A C <strong><ruby class="bilingual-term" lang="en">loop statement<rp>(</rp><rt lang="zh-CN">循环语句</rt><rp>)</rp></ruby></strong>, such as <code>while</code>, repeats code; a course Loop names a unit of learning. Context tells you which meaning is intended.</p>
+<p>The course colours connect the two languages: <strong>teal marks C</strong>, which implements the controller; <strong>amber marks Python</strong>, which connects the simulation, checks, and results. We sometimes call these Python tools <em><ruby class="bilingual-term" lang="en">glue<rp>(</rp><rt lang="zh-CN">连接工具</rt><rp>)</rp></ruby></em> because they help the parts work together. Closed Loop therefore names the robot’s feedback process, our build–test–reflect method, and the way C and Python complete a working system.</p>
+</section>
+<section id="read-the-codes-once-then-use-the-names" class="level2">
+<h2 class="anchored" data-anchor-id="read-the-codes-once-then-use-the-names">Read the codes once, then use the names</h2>
+<p>You will usually see a number beside a plain-language title, such as <strong>Loop 3 · Mode</strong>.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Code</th>
+<th>Read it as</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>W</strong></td>
+<td><ruby class="bilingual-term" lang="en">Week<rp>(</rp><rt lang="zh-CN">教学周</rt><rp>)</rp></ruby></td>
+<td>W2 is the second teaching week. W0 is the preparation period before teaching begins. Package filenames use W00, W01, W02, and so on for sorting.</td>
+</tr>
+<tr class="even">
+<td><strong>S</strong></td>
+<td><ruby class="bilingual-term" lang="en">Session<rp>(</rp><rt lang="zh-CN">课次</rt><rp>)</rp></ruby></td>
+<td>S03 is the third classroom meeting.</td>
+</tr>
+<tr class="odd">
+<td><strong>L</strong></td>
+<td><ruby class="bilingual-term" lang="en">Loop<rp>(</rp><rt lang="zh-CN">学习单元</rt><rp>)</rp></ruby></td>
+<td>L03 is Loop 3, <strong>Mode</strong>, about state and transitions. The first character is the letter L.</td>
+</tr>
+<tr class="even">
+<td><strong>A</strong></td>
+<td><ruby class="bilingual-term" lang="en">Assessment<rp>(</rp><rt lang="zh-CN">评价项目</rt><rp>)</rp></ruby></td>
+<td>A1 is Portfolio I, a collection of work from Loops 1–4.</td>
+</tr>
+</tbody>
+</table>
+<p>In this course, Session 3 teaches Loop 3. <strong>S03 tells you when we meet; L03 tells you which learning material to open.</strong> They currently share a number, but serve different purposes. For example, <code>W2 / S03 / L03</code> means “week 2, third meeting, Mode unit.” <code>L03</code> does not mean “lesson 3 of week 3.”</p>
+<p>There are <strong>six weeks, two meetings each week, and twelve Loops</strong>. Each meeting has four 45-minute teaching periods: 180 minutes of teaching, with breaks added between periods.</p>
+</section>
+<section id="the-route-through-six-weeks" class="level2">
+<h2 class="anchored" data-anchor-id="the-route-through-six-weeks">The route through six weeks</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Week</th>
+<th>First meeting</th>
+<th>Second meeting</th>
+<th>What this adds</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td><a href="../../course/loops/L01/mission.html">S01 / L01 <strong>Boot</strong></a></td>
+<td><a href="../../course/loops/L02/mission.html">S02 / L02 <strong>Reflex</strong></a></td>
+<td>Read values, print results, and choose with conditions.</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td><a href="../../course/loops/L03/mission.html">S03 / L03 <strong>Mode</strong></a></td>
+<td><a href="../../course/loops/L04/mission.html">S04 / L04 <strong>Filter</strong></a></td>
+<td>Remember state; use functions and arrays to process readings.</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td><a href="../../course/loops/L05/mission.html">S05 / L05 <strong>Map</strong></a></td>
+<td><a href="../../course/loops/L06/mission.html">S06 / L06 <strong>Close the Loop</strong></a></td>
+<td>Read a grid; connect decisions to feedback.</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td><a href="../../course/loops/L07/mission.html">S07 / L07 <strong>Route</strong></a></td>
+<td><a href="../../course/loops/L08/mission.html">S08 / L08 <strong>Telemetry</strong></a></td>
+<td>Turn a path into actions; record what happened.</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td><a href="../../course/loops/L09/mission.html">S09 / L09 <strong>Orders</strong></a></td>
+<td><a href="../../course/loops/L10/mission.html">S10 / L10 <strong>Energy</strong></a></td>
+<td>Queue tasks; decide when to charge.</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td><a href="../../course/loops/L11/mission.html">S11 / L11 <strong>Fleet</strong></a></td>
+<td><a href="../../course/loops/L12/mission.html">S12 / L12 <strong>Loop Day</strong></a></td>
+<td>Coordinate two robots; demonstrate, explain, and improve the system.</td>
+</tr>
+</tbody>
+</table>
+<p>In weeks 1–2, you investigate small pieces, often with recorded inputs. In weeks 3–4, you connect your code to the running robot. In weeks 5–6, you combine parts into a more capable system. The reference robot is available throughout, so an unfinished earlier exercise need not prevent you from taking part in the next class.</p>
+<p>You keep an individual repository in Sessions 1–4, while working with a classroom partner. From Session 5, pairs develop a shared controller. In Session 10, two pairs form a team of four. Everyone continues to explain and modify code individually. During paired work, change the person at the keyboard about every 20 minutes.</p>
+</section>
+<section id="a-typical-meeting" class="level2">
+<h2 class="anchored" data-anchor-id="a-typical-meeting">A typical meeting</h2>
+<p>We start by recalling an earlier idea and predicting a result. A short explanation introduces the new concept. You then build a small solution, run it, and compare the result with your prediction. We finish by explaining one result and recording a useful next step.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Label you will see</th>
+<th>What you do</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong><ruby class="bilingual-term" lang="en">Work order / Mission Card<rp>(</rp><rt lang="zh-CN">任务卡</rt><rp>)</rp></ruby></strong></td>
+<td>Read the task, expected behaviour, checks, and hand-in requirements. These two labels refer to the same task document.</td>
+</tr>
+<tr class="even">
+<td><strong><ruby class="bilingual-term" lang="en">Tick Talk<rp>(</rp><rt lang="zh-CN">概念短讲</rt><rp>)</rp></ruby></strong></td>
+<td>Follow a short explanation of one programming idea. A <em>tick</em> is one simulation step.</td>
+</tr>
+<tr class="odd">
+<td><strong><ruby class="bilingual-term" lang="en">Py Bite<rp>(</rp><rt lang="zh-CN">Python 小练习</rt><rp>)</rp></ruby></strong></td>
+<td>Run or adapt a small supplied Python tool.</td>
+</tr>
+<tr class="even">
+<td><strong><ruby class="bilingual-term" lang="en">Loop Review<rp>(</rp><rt lang="zh-CN">学习复盘</rt><rp>)</rp></ruby></strong></td>
+<td>Explain what you predicted, what happened, and what you changed.</td>
+</tr>
+<tr class="odd">
+<td><strong><ruby class="bilingual-term" lang="en">LOGBOOK<rp>(</rp><rt lang="zh-CN">学习日志</rt><rp>)</rp></ruby></strong></td>
+<td>Keep a brief record of your work, one useful test or bug, and any AI assistance. Chinese, English, or both are welcome.</td>
+</tr>
+<tr class="even">
+<td><strong><ruby class="bilingual-term" lang="en">Bug Museum<rp>(</rp><rt lang="zh-CN">错误案例集</rt><rp>)</rp></ruby></strong></td>
+<td>Save a small reproducible mistake and its explanation so that others can learn from it.</td>
+</tr>
+</tbody>
+</table>
+<p>If an idea is still unclear, the teacher will switch to a shorter example: trace a value on paper, arrange a few code lines, or change one line in a working program. You will still make a prediction and check it. Bring the unresolved question to the next meeting; the reference modules keep the shared activity running.</p>
+</section>
+<section id="choose-a-task-and-keep-evidence" class="level2">
+<h2 class="anchored" data-anchor-id="choose-a-task-and-keep-evidence">Choose a task and keep evidence</h2>
+<p><strong>Bronze</strong> is the core task for everyone. <strong>Silver</strong> and <strong>Gold</strong> extend it. Begin with Bronze, test it, and explain it before choosing an extension. Strong core work, useful tests, and a clear explanation can earn quality marks without an extension.</p>
+<p>A <strong><ruby class="bilingual-term" lang="en">reference module<rp>(</rp><rt lang="zh-CN">参考模块</rt><rp>)</rp></ruby></strong> is a supplied working part of the controller. When you add your own module to <code>core/</code>, the next build uses it. The <strong><ruby class="bilingual-term" lang="en">ownership report<rp>(</rp><rt lang="zh-CN">模块来源报告</rt><rp>)</rp></ruby></strong> tells you which parts came from you. It is a record of source selection; the checks and your explanation provide evidence of correctness. Loop 1 is a separate input/output exercise, so it does not replace a controller module.</p>
+<p>Allow about <strong>90–120 minutes of independent work per meeting</strong>. This includes 10–15 minutes of preparation, 15–20 minutes of follow-up reading, coding, assessment preparation, and your logbook. Team work uses the same allowance in the later weeks. Each reading task asks one question and points to a short section. Start with the course handout; use the linked reference to clarify the named topic. The <a href="../../course/guides/readings.html">reading guide</a> lists all twelve meetings.</p>
+</section>
+<section id="how-your-work-is-assessed" class="level2">
+<h2 class="anchored" data-anchor-id="how-your-work-is-assessed">How your work is assessed</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Code and name</th>
+<th>Evidence</th>
+<th style="text-align: right;">Share of course mark</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="../../course/assessments/A1/brief.html"><strong>A1 · Portfolio I</strong></a></td>
+<td>Individual work from Loops 1–4</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr class="even">
+<td><a href="../../course/assessments/A2/brief.html"><strong>A2 · Lab Check 1</strong></a></td>
+<td>A 50-minute individual practical check in Session 5</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr class="odd">
+<td><a href="../../course/assessments/A3/brief.html"><strong>A3 · Interim Demo</strong></a></td>
+<td>A six-minute pair demonstration and individual questions in Session 7</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr class="even">
+<td><a href="../../course/assessments/A4/brief.html"><strong>A4 · Portfolio II</strong></a></td>
+<td>Pair work from Loops 5, 7, 8, and 9</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr class="odd">
+<td><a href="../../course/assessments/A5/brief.html"><strong>A5 · Lab Check 2</strong></a></td>
+<td>A 60-minute individual practical check in Session 9</td>
+<td style="text-align: right;">15%</td>
+</tr>
+<tr class="even">
+<td><a href="../../course/assessments/A6/brief.html"><strong>A6 · Fleet Challenge</strong></a></td>
+<td>Team system, tests, tool, demonstration, and process</td>
+<td style="text-align: right;">30%</td>
+</tr>
+<tr class="odd">
+<td><a href="../../course/assessments/A7/brief.html"><strong>A7 · Code Viva</strong></a></td>
+<td>An eight-minute individual explanation and small code change</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr class="even">
+<td><a href="../../course/assessments/A8/brief.html"><strong>A8 · Reflection</strong></a></td>
+<td>An individual reflection in Chinese, 800–1,200 characters</td>
+<td style="text-align: right;">5%</td>
+</tr>
+</tbody>
+</table>
+<p>The brief for each assessment explains its criteria and preparation. <a href="../../course/assessments/A1/brief.html">Portfolio I</a> is your first brief. Normal Loop submissions have at least 72 hours after the session and release of the required files. The teacher will publish actual dates before teaching begins. If sessions are close together, you can continue the earlier task while using reference modules in the next class.</p>
+</section>
+<section id="from-one-robot-to-a-team-system" class="level2">
+<h2 class="anchored" data-anchor-id="from-one-robot-to-a-team-system">From one robot to a team system</h2>
+<p>In <a href="../../course/loops/L08/mission.html">Telemetry</a>, a <strong><ruby class="bilingual-term" lang="en">status flag<rp>(</rp><rt lang="zh-CN">状态标志位</rt><rp>)</rp></ruby></strong> records one yes/no condition. Several flags can be true together. A text log makes those conditions readable; the <a href="../../course/guides/binary-telemetry.html">optional binary lab</a> explores how to agree on exact bytes.</p>
+<p>In <a href="../../course/loops/L09/mission.html">Orders</a>, a <strong><ruby class="bilingual-term" lang="en">queue<rp>(</rp><rt lang="zh-CN">队列</rt><rp>)</rp></ruby></strong> preserves pending tasks in arrival order. In <a href="../../course/loops/L10/mission.html">Energy</a>, a <strong><ruby class="bilingual-term" lang="en">policy<rp>(</rp><rt lang="zh-CN">策略</rt><rp>)</rp></ruby></strong> states when an empty robot should seek charging and when charging is complete. The supplied tools let you try these modules in a working system.</p>
+<p>In <a href="../../course/loops/L11/mission.html">Fleet</a>, <strong><ruby class="bilingual-term" lang="en">arbitration<rp>(</rp><rt lang="zh-CN">仲裁</rt><rp>)</rp></ruby></strong> compares both robots’ proposed actions before choosing the final pair. The required <strong><ruby class="bilingual-term" lang="en">Two-robot league<rp>(</rp><rt lang="zh-CN">双车联赛</rt><rp>)</rp></ruby></strong> uses a supplied one-way traffic plan. Tests, reliable behaviour, and a clear explanation can earn full marks with Bronze work. The optional <strong><ruby class="bilingual-term" lang="en">Open league<rp>(</rp><rt lang="zh-CN">开放展示组</rt><rp>)</rp></ruby></strong> is a separate extension showcase; its <a href="../../course/guides/open-league.html">optional lab</a> includes two-way retreat, three- and four-robot examples, and recorded evidence. The common assessed scenario categories are published in the A6 brief. The teacher will announce the frozen version before the league.</p>
+<p>Use the <a href="../../site/fleet-replay.html">two-robot replay</a> to inspect a charging trip, or the <a href="../../site/wall-replay.html">wall-following replay</a> for a bounded Gold experiment with noisy distances. These are recorded examples to investigate; your own checks should identify the input and result you tested.</p>
+</section>
+<section id="begin-here" class="level2">
+<h2 class="anchored" data-anchor-id="begin-here">Begin here</h2>
+<ol type="1">
+<li>Open the <a href="../../course/week-00/start.html">workspace guide</a> and run the supplied delivery, or view the <a href="../../site/replay.html">recorded crossing</a>.</li>
+<li>Open <a href="../../course/loops/L01/mission.html">Loop 1 · Boot</a>. Identify the three input values and predict one output.</li>
+<li>Make one change, run it, and put one checked result in your logbook.</li>
+</ol>
+<p>Before you begin, tell a partner what <strong>Programming</strong>, <strong>SHUTTLE</strong>, and <strong>L01</strong> each name. Then complete this sentence: “A closed-loop controller checks ___ before choosing its next action.”</p>
+<p>For a quick reminder later, use the <a href="../../course/guides/glossary.html">course glossary</a>.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+        const codeEl = trigger.previousElementSibling.cloneNode(true);
+        for (const childEl of codeEl.children) {
+          if (isCodeAnnotation(childEl)) {
+            childEl.remove();
+          }
+        }
+        return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

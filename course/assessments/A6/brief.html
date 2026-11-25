@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.7.33">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>A6 · Fleet Challenge – Programming · Closed Loop</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+<script src="../../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../../site_libs/quarto-nav/headroom.min.js"></script>
+<link href="../../../brand/logos/icon-light.png" rel="icon" type="image/png">
+<script src="../../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-47637fa5df3b4fbd14cef77d5e711b3a.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../../site_libs/bootstrap/bootstrap-2ce136c38f9932e1321b2ef721ba69ba.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="../../../brand/course.css">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="../../../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../../../brand/logos/icon-light.svg" alt="" class="navbar-logo">
+    </a>
+    <a class="navbar-brand" href="../../../index.html">
+    <span class="navbar-title">Programming · Closed Loop</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../../index.html"> 
+<span class="menu-text">Course</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../../course/guides/course-guide.html"> 
+<span class="menu-text">Start here</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../../course/week-00/start.html"> 
+<span class="menu-text">Set up</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-learning-units" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Learning units</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-learning-units">    
+        <li>
+    <a class="dropdown-item" href="../../../course/loops/L01/mission.html">
+ <span class="dropdown-text">Loop 1 · Boot</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../course/loops/L02/mission.html">
+ <span class="dropdown-text">Loop 2 · Reflex</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../course/loops/L03/mission.html">
+ <span class="dropdown-text">Loop 3 · Mode</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../course/loops/L04/mission.html">
+ <span class="dropdown-text">Loop 4 · Filter</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../course/loops/L05/mission.html">
+ <span class="dropdown-text">Loop 5 · Map</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../course/loops/L06/mission.html">
+ <span class="dropdown-text">Loop 6 · Close the Loop</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../course/loops/L07/mission.html">
+ <span class="dropdown-text">Loop 7 · Route</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../course/loops/L08/mission.html">
+ <span class="dropdown-text">Loop 8 · Telemetry</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../course/loops/L09/mission.html">
+ <span class="dropdown-text">Loop 9 · Orders</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../course/loops/L10/mission.html">
+ <span class="dropdown-text">Loop 10 · Energy</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../course/loops/L11/mission.html">
+ <span class="dropdown-text">Loop 11 · Fleet</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../course/loops/L12/mission.html">
+ <span class="dropdown-text">Loop 12 · Loop Day</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-course-tools" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Course tools</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-course-tools">    
+        <li>
+    <a class="dropdown-item" href="../../../course/guides/calendar.html">
+ <span class="dropdown-text">Dates and deadlines</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../course/guides/live-lab.html">
+ <span class="dropdown-text">Local C demonstration</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../course/guides/comparison.html">
+ <span class="dropdown-text">Compare charging policies</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../course/guides/progress.html">
+ <span class="dropdown-text">Your code and evidence</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../course/bug-museum/index.html">
+ <span class="dropdown-text">Bug Museum</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../course/guides/offline.html">
+ <span class="dropdown-text">Print and video backups</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../course/guides/downloads.html">
+ <span class="dropdown-text">Packages</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../../../course/guides/readings.html"> 
+<span class="menu-text">Reading</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#build-one-reliable-two-robot-system" id="toc-build-one-reliable-two-robot-system" class="nav-link active" data-scroll-target="#build-one-reliable-two-robot-system">Build one reliable two-robot system</a></li>
+  <li><a href="#deliver" id="toc-deliver" class="nav-link" data-scroll-target="#deliver">Deliver</a></li>
+  <li><a href="#rubric-30-course-points" id="toc-rubric-30-course-points" class="nav-link" data-scroll-target="#rubric-30-course-points">Rubric: 30 course points</a></li>
+  <li><a href="#milestones-and-individual-results" id="toc-milestones-and-individual-results" class="nav-link" data-scroll-target="#milestones-and-individual-results">Milestones and individual results</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">A6 · Fleet Challenge</h1>
+<p class="subtitle lead">Teams of four · S10–S12 · 30% of the course</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Demonstrate in <strong>S12 on 31 December 2026</strong>. Final controller/tool files are due <strong>4 January 2027 at 23:59, Asia/Shanghai</strong>. This buffer covers the New Year/weekend without adding a new task; see the <a href="../../../course/guides/calendar.html">calendar</a>.</p>
+<section id="build-one-reliable-two-robot-system" class="level2">
+<h2 class="anchored" data-anchor-id="build-one-reliable-two-robot-system">Build one reliable two-robot system</h2>
+<p>Two pairs join in S10. Run both controllers on the five supplied practice scenarios, choose the more reliable baseline and bring in useful alternatives as whole-module replacements. Record the decision and each member’s responsibility. Everyone should retain a module they can explain and modify individually.</p>
+<p>The required <a href="../../../course/guides/course-guide.html">Two-robot league</a> uses the supplied one-way traffic plan and a simple priority rule. A reliable Bronze system can earn the full rubric. The optional Open league is a separate extension showcase; it does not set the required ranking or reliability standard.</p>
+</section>
+<section id="deliver" class="level2">
+<h2 class="anchored" data-anchor-id="deliver">Deliver</h2>
+<ul>
+<li>A reproducible controller version and a short build/run README.</li>
+<li>Unit-test evidence for orders, charging and the fleet rule, plus recorded scenario runs.</li>
+<li>One modest team Python tool: <a href="../../../course/assessments/A6/tool-spec.html">one-page specification</a>, example input/output, at least one test, instructions and an AI-use declaration.</li>
+<li>An A1-size poster and a five-minute pitch explaining a design decision, its test and one useful failure. Here A1 is a paper size, not Portfolio I.</li>
+<li>The team LOGBOOK, module choices, Git/submission history and peer-assessment responses.</li>
+</ul>
+<p>The teaching package currently provides the public scenarios, controller interfaces and tools named in the L09–L11 task cards. The <a href="../../../course/assessments/A6/scoring.html">frozen v1.0 scoring definition</a> specifies the common categories, reliability points, ties and rank calculation. The assessed common set is <code>a6-common-v1.0</code>, recorded with the grading version and input hashes. Practise with the supplied release; do not infer final marking thresholds from an illustrative event score.</p>
+</section>
+<section id="rubric-30-course-points" class="level2">
+<h2 class="anchored" data-anchor-id="rubric-30-course-points">Rubric: 30 course points</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 40%">
+<col style="width: 30%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Criterion</th>
+<th style="text-align: right;">Points</th>
+<th>Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Reliability</td>
+<td style="text-align: right;">6</td>
+<td>Deliveries, no HIT and no protocol errors against fixed public and hidden two-robot criteria</td>
+</tr>
+<tr class="even">
+<td>Common two-robot league rank</td>
+<td style="text-align: right;">2</td>
+<td>Final submitted controller run on the same assessed set as other teams</td>
+</tr>
+<tr class="odd">
+<td>Testing</td>
+<td style="text-align: right;">5</td>
+<td>Useful orders/charging/fleet unit tests and recorded scenario checks</td>
+</tr>
+<tr class="even">
+<td>Design clarity</td>
+<td style="text-align: right;">5</td>
+<td>Clear module interfaces, readable code and I/O kept out of logic modules</td>
+</tr>
+<tr class="odd">
+<td>Python tool</td>
+<td style="text-align: right;">5</td>
+<td>Specification, test, declared AI use and a working run on a fresh machine</td>
+</tr>
+<tr class="even">
+<td>Demonstration and poster</td>
+<td style="text-align: right;">5</td>
+<td>A clear five-minute explanation with visible evidence</td>
+</tr>
+<tr class="odd">
+<td>Team process</td>
+<td style="text-align: right;">2</td>
+<td>Decisions, contributions and experiments in LOGBOOK/history</td>
+</tr>
+<tr class="even">
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong>30</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Testing, design and explanation reward dependable work. Extra robots, a larger dashboard or a complex algorithm earn no automatic bonus.</p>
+</section>
+<section id="milestones-and-individual-results" class="level2">
+<h2 class="anchored" data-anchor-id="milestones-and-individual-results">Milestones and individual results</h2>
+<p>In S10, form the team, compare baselines and select the tool’s small purpose. Bring its specification for formative feedback in S11. Demonstrate a stable system in S12. Final controller/tool files are due no earlier than 72 hours after S12 and release of the final requirements; actual timestamps are announced in Asia/Shanghai.</p>
+<p>Reliability and ranking use the final submission rerun on the common assessed scenario version after the shared deadline. The S12 demonstration is therefore not the only opportunity to finish the newly taught Fleet work. The frozen rules apply to every team; compatible corrections use a new revision and equal reruns.</p>
+<p>Each student’s A6 result is <code>min(30, team points × peer factor)</code>, with the factor limited to 0.8–1.1. Peer evidence is reviewed alongside the work history; typed line counts do not determine contribution. The individual viva and reflection are separate assessments.</p>
+<div class="check">
+<p><strong><ruby class="bilingual-term" lang="en">Key points<rp>(</rp><rt lang="zh-CN">要点</rt><rp>)</rp></ruby></strong></p>
+<p>A6四人团队共30课程分：可靠性6、共同双车名次2、测试5、设计5、Python工具5、展示海报5、过程2。采用冻结v1.0共同规则；Open league不影响共同排名。12月31日S12展示稳定版本；控制器、测试、工具规格/测试/AI声明、A1纸幅海报、日志及peer材料最终截止2027年1月4日23:59（Asia/Shanghai）。个人分为团队分乘经复核的0.8–1.1系数，最高30分；Bronze可获高分。</p>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+        const codeEl = trigger.previousElementSibling.cloneNode(true);
+        for (const childEl of codeEl.children) {
+          if (isCodeAnnotation(childEl)) {
+            childEl.remove();
+          }
+        }
+        return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

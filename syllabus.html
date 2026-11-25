@@ -1,0 +1,950 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.7.33">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>课程大纲 · Course syllabus – Programming · Closed Loop</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<link href="./brand/logos/icon-light.png" rel="icon" type="image/png">
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-47637fa5df3b4fbd14cef77d5e711b3a.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-2ce136c38f9932e1321b2ef721ba69ba.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="brand/course.css">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    <img src="./brand/logos/icon-light.svg" alt="" class="navbar-logo">
+    </a>
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Programming · Closed Loop</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Course</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./course/guides/course-guide.html"> 
+<span class="menu-text">Start here</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./course/week-00/start.html"> 
+<span class="menu-text">Set up</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-learning-units" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Learning units</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-learning-units">    
+        <li>
+    <a class="dropdown-item" href="./course/loops/L01/mission.html">
+ <span class="dropdown-text">Loop 1 · Boot</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./course/loops/L02/mission.html">
+ <span class="dropdown-text">Loop 2 · Reflex</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./course/loops/L03/mission.html">
+ <span class="dropdown-text">Loop 3 · Mode</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./course/loops/L04/mission.html">
+ <span class="dropdown-text">Loop 4 · Filter</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./course/loops/L05/mission.html">
+ <span class="dropdown-text">Loop 5 · Map</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./course/loops/L06/mission.html">
+ <span class="dropdown-text">Loop 6 · Close the Loop</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./course/loops/L07/mission.html">
+ <span class="dropdown-text">Loop 7 · Route</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./course/loops/L08/mission.html">
+ <span class="dropdown-text">Loop 8 · Telemetry</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./course/loops/L09/mission.html">
+ <span class="dropdown-text">Loop 9 · Orders</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./course/loops/L10/mission.html">
+ <span class="dropdown-text">Loop 10 · Energy</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./course/loops/L11/mission.html">
+ <span class="dropdown-text">Loop 11 · Fleet</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./course/loops/L12/mission.html">
+ <span class="dropdown-text">Loop 12 · Loop Day</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-course-tools" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Course tools</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-course-tools">    
+        <li>
+    <a class="dropdown-item" href="./course/guides/calendar.html">
+ <span class="dropdown-text">Dates and deadlines</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./course/guides/live-lab.html">
+ <span class="dropdown-text">Local C demonstration</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./course/guides/comparison.html">
+ <span class="dropdown-text">Compare charging policies</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./course/guides/progress.html">
+ <span class="dropdown-text">Your code and evidence</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./course/bug-museum/index.html">
+ <span class="dropdown-text">Bug Museum</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./course/guides/offline.html">
+ <span class="dropdown-text">Print and video backups</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./course/guides/downloads.html">
+ <span class="dropdown-text">Packages</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="./course/guides/readings.html"> 
+<span class="menu-text">Reading</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#学习目标-learning-outcomes" id="toc-学习目标-learning-outcomes" class="nav-link active" data-scroll-target="#学习目标-learning-outcomes">学习目标 · Learning outcomes</a></li>
+  <li><a href="#学习进度-the-twelve-meetings" id="toc-学习进度-the-twelve-meetings" class="nav-link" data-scroll-target="#学习进度-the-twelve-meetings">学习进度 · The twelve meetings</a></li>
+  <li><a href="#考核与提交-assessment-and-submission" id="toc-考核与提交-assessment-and-submission" class="nav-link" data-scroll-target="#考核与提交-assessment-and-submission">考核与提交 · Assessment and submission</a>
+  <ul class="collapse">
+  <li><a href="#作品集日历-portfolio-deadlines" id="toc-作品集日历-portfolio-deadlines" class="nav-link" data-scroll-target="#作品集日历-portfolio-deadlines">作品集日历 · Portfolio deadlines</a></li>
+  </ul></li>
+  <li><a href="#实践合作与-ai-practice-collaboration-and-ai" id="toc-实践合作与-ai-practice-collaboration-and-ai" class="nav-link" data-scroll-target="#实践合作与-ai-practice-collaboration-and-ai">实践、合作与 AI · Practice, collaboration and AI</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">课程大纲 · Course syllabus</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="brand/shuttle-banner.png" class="img-fluid figure-img"></p>
+<figcaption>仓库线框图过渡为仿真场景：一辆载货小车在路口等待行人通过，另一辆沿标记路线驶向装卸区。 / A wireframe warehouse becomes a simulation. One loaded shuttle waits at a pedestrian crossing while another follows the marked route toward a loading bay.</figcaption>
+</figure>
+</div>
+<p><strong>程序设计课程大纲 · Course syllabus | 2026 年秋季 · Autumn 2026</strong></p>
+<p>在「零号仓」里，一台搬运机器人正要前进，有人走进了它的路线。机器人该等多久？哪一条传感器记录能说明它可以继续走了？六周里，你会从读懂一行数据开始，逐步接手 SHUTTLE 仿真机器人的 C 控制器，最后与队友一起演示两台机器人怎样安全地完成订单。</p>
+<p>At Depot 0, a warehouse robot is about to move when someone steps into its path. How long should it wait? Which sensor reading would tell it to move again? Over six weeks you will go from reading one line of data to writing parts of the SHUTTLE robot’s C controller. Your team will finish by demonstrating how two simulated robots can deliver orders safely.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>课程安排</th>
+<th>Course arrangements</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>上课 · Meetings</td>
+<td>2026 年 11 月 24 日至 12 月 31 日，每周二、周四上午第 2–5 节。每次 4 学时，每学时 45 分钟。共 12 次、48 学时（36 小时），课间按学校作息另计。</td>
+<td>Tuesdays and Thursdays, 24 November–31 December 2026, morning periods 2–5. Twelve meetings of four 45-minute periods give 36 hours of teaching. Breaks follow the school timetable.</td>
+</tr>
+<tr class="even">
+<td>自学 · Independent work</td>
+<td>每次课共安排 90–120 分钟自学，其中课前阅读约 10–15 分钟，课后阅读约 15–20 分钟。编程、日志、考核准备和后期团队工作均计入这段时间。</td>
+<td>Allow 90–120 minutes per meeting, including 10–15 minutes of reading before class and 15–20 minutes afterwards. Coding, your logbook, assessment preparation and later team work all fit within this time.</td>
+</tr>
+<tr class="odd">
+<td>工具 · Tools</td>
+<td>在电脑上使用文本编辑器、C99 编译器、GNU make 和 Python 3.10 或以上版本。课程从可运行的仿真系统起步，面向编程初学者。</td>
+<td>Use a text editor, a C99 compiler, GNU make and Python 3.10 or later. Beginners start with a working simulation.</td>
+</tr>
+</tbody>
+</table>
+<p><a href="course/zh-CN/lecture-slides.zh-CN.pdf">简体中文课件 · Chinese lecture slides (PDF)</a> · <a href="./course/guides/course-guide.html">课程指南 · Course guide</a> · <a href="./course/guides/glossary.html">双语术语表 · Bilingual glossary</a></p>
+<section id="学习目标-learning-outcomes" class="level2">
+<h2 class="anchored" data-anchor-id="学习目标-learning-outcomes">学习目标 · Learning outcomes</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>学完本课，你应能……</th>
+<th>By the end, you should be able to…</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>用 C 读取、处理和输出数据。根据状态和边界条件写出分支、循环和函数。</td>
+<td>Read, process and print data in C. Write branches, loops and functions that handle state and boundary cases.</td>
+</tr>
+<tr class="even">
+<td>用数组存储传感器读数和地图，用结构体与指针在函数间传递状态，用位掩码记录多个状态标志。</td>
+<td>Store sensor readings and maps in arrays, pass state through structures and pointers, and record several status flags with a bit mask.</td>
+</tr>
+<tr class="odd">
+<td>按公开接口编写和替换 C 模块，解释传感器读数、决策、动作和反馈之间的联系。</td>
+<td>Implement and replace C modules through their public interfaces. Trace how a sensor observation leads to a decision, an action and feedback.</td>
+</tr>
+<tr class="even">
+<td>为一个边界输入先写出预期结果，运行测试，用日志定位错误，再验证修复。</td>
+<td>Predict the result at a boundary, run the test, use a log to locate a bug and verify the fix.</td>
+</tr>
+<tr class="odd">
+<td>用现成的 Python 工具运行实验，再与团队为一个小工具写规格、示例和测试。能够亲自解释并修改自己贡献的代码。</td>
+<td>Run experiments with supplied Python tools, then specify and test a small tool with your team. Explain and modify code you contributed.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="学习进度-the-twelve-meetings" class="level2">
+<h2 class="anchored" data-anchor-id="学习进度-the-twelve-meetings">学习进度 · The twelve meetings</h2>
+<p>下表日期均为 2026 年。每个单元的任务卡给出输入、预期行为和自检步骤。</p>
+<p>All dates below are in 2026. Each linked mission gives the inputs, expected behaviour and checks for that unit.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>周 · W</th>
+<th>日期 · Date</th>
+<th>课次与任务卡 · Session and mission</th>
+<th>课堂实践 · What you will practise</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>11/24 周二 · Tue 24 Nov</td>
+<td><a href="./course/loops/L01/mission.html">S01/L01 启动 · Boot</a></td>
+<td>读一条传感器记录，换算单位并打印。开始 A1。 / Read a sensor record, convert units and print it. Begin A1.</td>
+</tr>
+<tr class="even">
+<td>1</td>
+<td>11/26 周四 · Thu 26 Nov</td>
+<td><a href="./course/loops/L02/mission.html">S02/L02 条件决策 · Reflex</a></td>
+<td>用条件判断前方是否受阻、电量是否低于阈值，并测试临界值。 / Write and test the conditions for a blocked path and a low battery.</td>
+</tr>
+<tr class="odd">
+<td>2</td>
+<td>12/1 周二 · Tue 1 Dec</td>
+<td><a href="./course/loops/L03/mission.html">S03/L03 状态 · Mode</a></td>
+<td>用 <code>enum</code> 和 <code>switch</code> 追踪待命、移动和故障三种状态。 / Trace idle, moving and fault states with <code>enum</code> and <code>switch</code>.</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>12/3 周四 · Thu 3 Dec</td>
+<td><a href="./course/loops/L04/mission.html">S04/L04 滤波 · Filter</a></td>
+<td>用数组和函数维护最近几次读数，手算并验证移动平均。 / Keep recent readings in an array and check a moving average by hand.</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>12/8 周二 · Tue 8 Dec</td>
+<td><a href="./course/loops/L05/mission.html">S05/L05 地图 · Map</a></td>
+<td>A2 上机测验。随后结对从文本读入二维地图，查找起点和充电点。 / Take A2, then load a text grid in pairs and locate the start and charger.</td>
+</tr>
+<tr class="even">
+<td>3</td>
+<td>12/10 周四 · Thu 10 Dec</td>
+<td><a href="./course/loops/L06/mission.html">S06/L06 用反馈闭合控制回路 · Close the Loop</a></td>
+<td>从结构体读取反馈，让机器人遇人等待、路通后续行。用日志标出两次决策。 / Read feedback from structures, make the robot wait and resume, and identify both decisions in the log.</td>
+</tr>
+<tr class="odd">
+<td>4</td>
+<td>12/15 周二 · Tue 15 Dec</td>
+<td><a href="./course/loops/L07/mission.html">S07/L07 路线 · Route</a></td>
+<td>按预约展示 A3。在新任务中，将提供的寻路结果转换成转向和前进命令。 / Demonstrate A3 at your appointment. In the new lesson, turn a supplied path into turns and forward moves.</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>12/17 周四 · Thu 17 Dec</td>
+<td><a href="./course/loops/L08/mission.html">S08/L08 遥测 · Telemetry</a></td>
+<td>用无符号位掩码记录状态，读 CSV 日志验证决策。符合条件者可参加 A2 平行卷测验。 / Use unsigned bit masks and CSV logs to explain a decision. Eligible students may take the A2 parallel paper.</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>12/22 周二 · Tue 22 Dec</td>
+<td><a href="./course/loops/L09/mission.html">S09/L09 订单 · Orders</a></td>
+<td>A5 上机测验。随后实现固定容量的先进先出队列，测试队满和队空。 / Take A5, then implement a bounded first-in, first-out queue and test it when full and empty.</td>
+</tr>
+<tr class="even">
+<td>5</td>
+<td>12/24 周四 · Thu 24 Dec</td>
+<td><a href="./course/loops/L10/mission.html">S10/L10 能量管理 · Energy</a></td>
+<td>测试充电策略的起止条件，解释头文件和实现的关系。两个双人小组合成四人团队，在五个练习场景中比较控制器并选定团队版本。 / Test charging boundaries and connect a header to its implementation. Join two pairs, compare controllers on five practice scenarios and choose a team version.</td>
+</tr>
+<tr class="odd">
+<td>6</td>
+<td>12/29 周二 · Tue 29 Dec</td>
+<td><a href="./course/loops/L11/mission.html">S11/L11 车队 · Fleet</a></td>
+<td>按给定单向通行方案解决双车争用同一格的问题，带上 Python 工具规格说明，听取反馈。A7 口试开始。 / Resolve competing moves on a one-way traffic plan and bring your Python tool specification for feedback. A7 appointments begin.</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>12/31 周四 · Thu 31 Dec</td>
+<td><a href="./course/loops/L12/mission.html">S12/L12 闭环日 · Loop Day</a></td>
+<td>用 A6 团队演示和海报解释一项设计决定，展示测试及有启发的失败。完成其余 A7 口试。 / Present an A6 design decision with a poster, a test and an instructive failure. Remaining A7 appointments take place.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="考核与提交-assessment-and-submission" class="level2">
+<h2 class="anchored" data-anchor-id="考核与提交-assessment-and-submission">考核与提交 · Assessment and submission</h2>
+<p>八项考核合计 <strong>100%</strong>。A1、A2、A5、A7、A8 是个人项目，合计 50%。A3 另含个人评分。预约时间和交件位置以课堂通知为准。</p>
+<p>The eight assessments total <strong>100%</strong>. The individual items A1, A2, A5, A7 and A8 make up 50%. A3 also has an individual component. Follow the class notice for appointment slots and submission locations.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>项目 · Assessment</th>
+<th style="text-align: right;">占比 · Weight</th>
+<th>时间与形式</th>
+<th>When, who and what</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="./course/assessments/A1/brief.html">A1 作品集一 · Portfolio I</a></td>
+<td style="text-align: right;">10%</td>
+<td>个人。提交 L01–L04 四个版本，各附自检、质量证据和日志。12 月 8 日阶段截止。</td>
+<td>Individual. Submit four L01–L04 versions, each with a public check, quality evidence and logbook entry. Phase closes 8 Dec.</td>
+</tr>
+<tr class="even">
+<td><a href="./course/assessments/A2/brief.html">A2 上机测验一 · Lab Check 1</a></td>
+<td style="text-align: right;">10%</td>
+<td>12 月 8 日 S05，个人 50 分钟，考 L01–L04。写两个函数，修一个错误并用中文解释，预测三段代码的输出。交 C 源文件和书面答案。</td>
+<td>Individual, 50 minutes on 8 Dec (S05), covering L01–L04. Write two functions, fix and explain a bug in Chinese, and predict three outputs. Hand in C source and written answers.</td>
+</tr>
+<tr class="odd">
+<td><a href="./course/assessments/A3/brief.html">A3 中期演示 · Interim Demo</a></td>
+<td style="text-align: right;">10%</td>
+<td>12 月 15 日 S07，每对 6 分钟。带 L05/L06 代码、等待后恢复的日志和边界测试。两人共同运行行人场景及未见地图（60%），各自解释并现场修改（40%）。</td>
+<td>Six minutes per pair on 15 Dec (S07). Bring L05/L06 source, a wait/resume log and a boundary test. Walker and unseen-map runs earn the shared 60%. Each partner explains and edits their code for the remaining 40%.</td>
+</tr>
+<tr class="even">
+<td><a href="./course/assessments/A4/brief.html">A4 作品集二 · Portfolio II</a></td>
+<td style="text-align: right;">10%</td>
+<td>双人。提交 L05、L07、L08、L09 的代码、自检、质量证据和日志，写清分工。12 月 25 日阶段截止。</td>
+<td>Pairs. Submit code, checks, quality evidence and contributions for L05, L07, L08 and L09. Phase closes 25 Dec.</td>
+</tr>
+<tr class="odd">
+<td><a href="./course/assessments/A5/brief.html">A5 上机测验二 · Lab Check 2</a></td>
+<td style="text-align: right;">15%</td>
+<td>12 月 22 日 S09，个人 60 分钟，考 L05–L08 的二维数组、字符串、结构体、指针和位掩码。题型和提交形式同 A2。</td>
+<td>Individual, 60 minutes on 22 Dec (S09). Covers L05–L08 arrays, strings, structures, pointers and bit masks. Same task types and hand-in as A2.</td>
+</tr>
+<tr class="even">
+<td><a href="./course/assessments/A6/brief.html">A6 车队挑战 · Fleet Challenge</a></td>
+<td style="text-align: right;">30%</td>
+<td>四人团队。12 月 31 日 S12 以稳定版本做 5 分钟展示，配 A1 规格海报。2027 年 1 月 4 日 23:59 前交最终控制器、构建与运行说明、测试和场景记录、Python 工具及规格、海报、日志与互评。</td>
+<td>Teams of four. Give a five-minute demonstration of a stable version with an A1-size poster on 31 Dec (S12). By 4 Jan 2027 at 23:59, submit the final controller, build/run instructions, tests and scenario runs, Python tool and spec, poster, logbook and peer evidence.</td>
+</tr>
+<tr class="odd">
+<td><a href="./course/assessments/A7/brief.html">A7 代码口试 · Code Viva</a></td>
+<td style="text-align: right;">10%</td>
+<td>12 月 29 日或 31 日按预约进行，每人 8 分钟，两天范围均为 L01–L10。用中文讲解自己的模块（40%），预测、修改、验证（40%），回答两个概念题（20%）。</td>
+<td>Individual, eight minutes by appointment on 29 or 31 Dec.&nbsp;Both days cover L01–L10. Explain your module in Chinese (40%), predict, make and test a change (40%), and answer two concept questions (20%).</td>
+</tr>
+<tr class="even">
+<td><a href="./course/assessments/A8/brief.html">A8 个人反思 · Reflection</a></td>
+<td style="text-align: right;">5%</td>
+<td>2027 年 1 月 4 日 23:59 前交个人中文反思（800–1,200 字）和简短证据清单。结合本人经历，比较 C 与 Python，说明模型局限、一次有收获的错误及 AI 使用情况。</td>
+<td>By 4 Jan 2027 at 23:59, submit an individual reflection in Chinese (800–1,200 Chinese characters) and a short evidence list. Use your work to discuss a C/Python comparison, a model limitation, a useful bug and your choice about AI use.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>A2 与 A5 · Lab Check rules.</strong> 可以查看自己的仓库和课程笔记。须独立完成，期间禁用互联网、AI 和同学间通信。A2 低于 40% 的同学完成辅导后可于 12 月 17 日参加平行卷测验。平行卷成绩以 40% 为上限，再与原成绩取较高者。</p>
+<p>You may consult your own repository and course notes. Work individually, with internet access, AI and student communication prohibited. If your A2 result is below 40%, you may take the parallel paper on 17 Dec after the support session. The higher of the original mark and the parallel mark capped at 40% is recorded.</p>
+<p><strong>A6 双车联赛 · The common two-robot league.</strong> 最终截止后，所有团队的控制器在同一组场景上复跑。30 分中，可靠性占 6 分，共同排名 2 分，测试、设计、Python 工具、展示与海报各 5 分，团队过程 2 分。个人成绩为团队分乘以经审核的互评系数（0.8–1.1），最高 30 分。开放展示组可自愿参加，完成基础方案、测试充分且说明清楚的团队也可以获得满分。</p>
+<p>After the final deadline, all submitted controllers are rerun on the same scenarios. Of 30 points, reliability earns 6, league rank 2, tests 5, design 5, the Python tool 5, the demonstration and poster 5, and team process 2. Your individual score is the team score multiplied by a reviewed peer factor of 0.8–1.1, capped at 30. The Open league is optional. A robust Bronze solution is eligible for the full rubric. <a href="./course/assessments/A6/scoring.html">共同评分规则 · Scoring rules</a></p>
+<section id="作品集日历-portfolio-deadlines" class="level3">
+<h3 class="anchored" data-anchor-id="作品集日历-portfolio-deadlines">作品集日历 · Portfolio deadlines</h3>
+<p>以下各项以及最终文件的截止时间均为 <strong>北京时间 23:59（Asia/Shanghai）</strong>。每个作品集内的四个单元等权，每单元 10 分，其中基础任务通过自检占 5 分，额外测试等质量证据占 3 分，日志占 2 分。</p>
+<p>All portfolio and final-file deadlines are at <strong>23:59 Shanghai time (Asia/Shanghai)</strong>. The four units in each portfolio carry equal weight. Each earns up to 5 points for passing Bronze checks, 3 for quality evidence such as additional tests, and 2 for the logbook.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>作品集 · Portfolio</th>
+<th>单元提交日 · Normal due dates (2026)</th>
+<th>阶段截止 · Final revision deadline</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A1（个人 · individual）</td>
+<td>L01 — 11 月 27 日 / 27 Nov · L02 — 12 月 1 日 / 1 Dec · L03 — 12 月 4 日 / 4 Dec · L04 — 12 月 8 日 / 8 Dec</td>
+<td>12 月 8 日 / 8 Dec</td>
+</tr>
+<tr class="even">
+<td>A4（双人 · pair）</td>
+<td>L05 — 12 月 11 日 / 11 Dec · L07 — 12 月 18 日 / 18 Dec · L08 — 12 月 22 日 / 22 Dec · L09 — 12 月 25 日 / 25 Dec</td>
+<td>12 月 25 日 / 25 Dec</td>
+</tr>
+</tbody>
+</table>
+<p>阶段截止前可无罚补交或修订基础任务。保留旧版本，修订时用新标记，例如 <code>loop-L02-r2</code>，或按教师公布的文件提交方式标注版本。每个作品集任务在授课且材料可用后至少留 72 小时。如材料晚发，教师会公布新的时间，必要时相应顺延阶段截止日。</p>
+<p>You may submit or correct Bronze work without penalty until its phase closes. Keep the old version and label the revision, for example <code>loop-L02-r2</code>, or use the instructor’s file-submission route. Each portfolio task stays open for at least 72 hours after teaching and availability of the required files. If materials arrive late, the instructor will publish a revised time and extend the phase cut-off where needed. <a href="./course/guides/calendar.html">完整日历 · Full calendar</a></p>
+</section>
+</section>
+<section id="实践合作与-ai-practice-collaboration-and-ai" class="level2">
+<h2 class="anchored" data-anchor-id="实践合作与-ai-practice-collaboration-and-ai">实践、合作与 AI · Practice, collaboration and AI</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>课堂约定</th>
+<th>How we work</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>闭环。</strong> 感知 → 决策 → 执行 → 复盘。先写预测，再编译运行。若结果不同，找出第一处差异，记录使用的输入、命令和实际输出，再动手修改。</td>
+<td><strong>Close the loop.</strong> Sense → Decide → Act → Reflect. Predict, compile and run. If the result differs, find the first mismatch. Record the input, command and observed output before editing.</td>
+</tr>
+<tr class="even">
+<td><strong>基础与拓展。</strong> 先完成并解释 Bronze（基础任务），再选做 Silver 或 Gold。一个能区分正确与错误实现的边界测试，就可以成为质量证据。已有参考模块可以撑起整车运行。请在学习日志中标明哪一部分是自己的实现。</td>
+<td><strong>Bronze, Silver and Gold.</strong> Start with Bronze, test it and explain it before taking on an optional extension. A boundary case that distinguishes a correct implementation from a faulty one can earn quality credit. Supplied reference modules keep the robot running. Identify your own modules in the logbook.</td>
+</tr>
+<tr class="odd">
+<td><strong>合作与语言。</strong> S01–S04 课堂结对、个人留存版本。S05–S09 两人共建控制器。S10 两对组成四人团队。结对时约每 20 分钟交换操作与观察角色。代码标识符用英语。日志可用中文、英文或双语。上机测验的书面解释、口试及最终反思用中文，可保留英文术语。</td>
+<td><strong>Partners and languages.</strong> Keep your own work in S01–S04 while practising in pairs. Build a shared controller in S05–S09. Two pairs form a team in S10. Swap driver and navigator about every 20 minutes. Use English identifiers. Write your logbook in either language or both. Use Chinese for written Lab Check explanations, the viva and final reflection, with English technical terms where useful.</td>
+</tr>
+<tr class="even">
+<td><strong>C 与 AI。</strong> 基础 C 函数由学生自己编写。可请 AI 解释概念、协助调试或提出测试思路。按任务或提交记录所获帮助和验证方法。每位成员都应能解释并现场修改自己贡献的代码。</td>
+<td><strong>AI and C.</strong> Write the Bronze C functions yourselves. You may ask AI for explanations, debugging help or test ideas. Declare the help per task or commit and record how you checked it. Be ready to explain and change your own contribution.</td>
+</tr>
+<tr class="odd">
+<td><strong>Python 工具。</strong> 前八次课运行或调整提供的脚本。S09 结对讨论工具的用途。S10 组成四人团队后，选定一个问题，例如日志中前方距离为零的次数。先写一页规格，注明输入、输出和例子，再动手实现。可以使用 AI。提交时附使用声明、至少一个自行设计的测试及运行说明。学校如有更严格的 AI 使用规定，以校规为准。</td>
+<td><strong>The Python tool.</strong> Use or adapt supplied scripts in S01–S08. Discuss tool ideas with your partner in S09. Once your team of four forms in S10, choose one question, such as how often a log showed zero free distance. Write a one-page specification with input, output and an example before implementing. AI help is allowed. Include a declaration, at least one test of your own and instructions for running the tool. Stricter university AI rules take precedence.</td>
+</tr>
+</tbody>
+</table>
+<p>学习时手边可以放一份日志。每次只写清一件事，例如「改变哪一行或哪一个输入后，我凭什么知道结果正确？」复盘时找出对应版本或日志行给同伴看。</p>
+<p>Keep a logbook entry small enough to answer one question, such as “After I changed that input, how did I know the result was right?” At the review, show a partner the version or log row that answers it. <a href="./course/bug-museum/index.html">错误案例集 · Bug Museum</a> · <a href="./course/assessments/A6/tool-spec.html">团队工具规格 · Team tool specification</a></p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+        const codeEl = trigger.previousElementSibling.cloneNode(true);
+        for (const childEl of codeEl.children) {
+          if (isCodeAnnotation(childEl)) {
+            childEl.remove();
+          }
+        }
+        return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

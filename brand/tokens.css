@@ -1,0 +1,16 @@
+/* Generated from _brand.yml by shuttle/glue/brand.py; do not edit. */
+:root {
+  --loop-ink: #0E1A2B;
+  --loop-paper: #F7F5F0;
+  --loop-slate: #566173;
+  --loop-grid: #D9DEE4;
+  --loop-teal: #0A716C;
+  --loop-teal-tint: #E4F3F1;
+  --loop-teal-bright: #2BB5AC;
+  --loop-amber: #F2A516;
+  --loop-amber-deep: #8A5800;
+  --loop-amber-tint: #FCEFD2;
+  --loop-fault: #B4313A;
+  --loop-fault-tint: #FBEAEA;
+  --loop-pass: #237A36;
+}
